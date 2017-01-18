@@ -1,4 +1,5 @@
-1. dir
-1. dir2
-1. file1
-1. .travis.yml
+
+1.    .travis.yml
+1.    phpunit.xml.dist
+1.    tests/
+1.    bin/
