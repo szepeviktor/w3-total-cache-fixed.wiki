@@ -1,3 +1,5 @@
+First remove execution bits from upstream release files.
+
 ### Git settings
 
 1. .gitattributes
