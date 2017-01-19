@@ -17,7 +17,8 @@ First remove execution bits from upstream release files.
 1. ISSUE_TEMPLATE.md
 1. PULL_REQUEST_TEMPLATE.md
 
-### License
+### Text files
 
-LICENSE
+1. README.md
+1. LICENSE
 
