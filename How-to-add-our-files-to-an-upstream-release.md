@@ -1,0 +1,21 @@
+### Git settings
+
+1. .gitattributes
+1. .gitignore
+
+### Tests
+
+1. .travis.yml
+1. phpunit.xml.dist
+1. tests/
+1. bin/
+
+### GitHub templates
+
+1. ISSUE_TEMPLATE.md
+1. PULL_REQUEST_TEMPLATE.md
+
+### License
+
+LICENSE
+
