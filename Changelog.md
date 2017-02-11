@@ -21,3 +21,4 @@ Type | More Information |
 :beetle: Bug Fix | [W3TC is Collecting Tracking Usage At All Times](https://github.com/szepeviktor/w3-total-cache-fixed/pull/349) :fire: |
 :beetle: Bug Fix | [Additional Home URLs (set in Page Cache) not Purging](https://github.com/szepeviktor/w3-total-cache-fixed/pull/357) |
 :beetle: Bug Fix | [Configuration Bug -- Redis/Memcached Server Entries](https://github.com/szepeviktor/w3-total-cache-fixed/pull/367) |
+:beetle: Bug Fix | [Fix For Undefined Variable "is_amp_endpoint"](https://github.com/szepeviktor/w3-total-cache-fixed/pull/370) |
