@@ -21,6 +21,6 @@ Type | More Information |
 :beetle: Bug Fix | [W3TC is Collecting Tracking Usage At All Times](https://github.com/szepeviktor/w3-total-cache-fixed/pull/349) :fire: |
 :beetle: Bug Fix | [Additional Home URLs (set in Page Cache) not Purging](https://github.com/szepeviktor/w3-total-cache-fixed/pull/357) |
 :beetle: Bug Fix | [Configuration Bug &ndash; Redis/Memcached Server Entries](https://github.com/szepeviktor/w3-total-cache-fixed/pull/367) |
-:beetle: Bug Fix | [Undefined Variable: _"is_amp_endpoint"_](https://github.com/szepeviktor/w3-total-cache-fixed/pull/370) |
-:beetle: Bug Fix | [Error Message: _"Trying to Get Property of Non-Object"_](https://github.com/szepeviktor/w3-total-cache-fixed/pull/376) |
-:diamond_shape_with_a_dot_inside: Update | [Page Cache &ndash; Accepted Query Strings Enhancement](https://github.com/szepeviktor/w3-total-cache-fixed/pull/380) |
+:beetle: Bug Fix | [Undefined Variable: _is_amp_endpoint_](https://github.com/szepeviktor/w3-total-cache-fixed/pull/370) |
+:beetle: Bug Fix | [Error Message: _Trying to Get Property of Non-Object_](https://github.com/szepeviktor/w3-total-cache-fixed/pull/376) |
+:diamond_shape_with_a_dot_inside: Update | [Page Cache &ndash; _Accepted Query Strings_ Enhancement](https://github.com/szepeviktor/w3-total-cache-fixed/pull/380) |
