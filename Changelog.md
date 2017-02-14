@@ -26,3 +26,4 @@ Type | More Information |
 :diamond_shape_with_a_dot_inside: Update | [Page Cache &ndash; _Accepted Query Strings_ Enhancement](https://github.com/szepeviktor/w3-total-cache-fixed/pull/380) |
 :beetle: Bug Fix | [Removing WP Query String From URLs](https://github.com/szepeviktor/w3-total-cache-fixed/pull/382) |
 :diamond_shape_with_a_dot_inside: Update | [Enhance _remove_query()_ to Recognize Other Ampersand Forms](https://github.com/szepeviktor/w3-total-cache-fixed/pull/383) |
+:beetle: Bug Fix | [Browser Cache - Keeping WP Query String](https://github.com/szepeviktor/w3-total-cache-fixed/pull/384) |
