@@ -24,3 +24,5 @@ Type | More Information |
 :beetle: Bug Fix | [Undefined Variable: _is_amp_endpoint_](https://github.com/szepeviktor/w3-total-cache-fixed/pull/370) |
 :beetle: Bug Fix | [Error Message: _Trying to Get Property of Non-Object_](https://github.com/szepeviktor/w3-total-cache-fixed/pull/376) |
 :diamond_shape_with_a_dot_inside: Update | [Page Cache &ndash; _Accepted Query Strings_ Enhancement](https://github.com/szepeviktor/w3-total-cache-fixed/pull/380) |
+:beetle: Bug Fix | [Removing WP Query String From URLs](https://github.com/szepeviktor/w3-total-cache-fixed/pull/382) |
+:diamond_shape_with_a_dot_inside: Update | [Enhancing _remove_query()_ to Recognize Other Ampersand Forms](https://github.com/szepeviktor/w3-total-cache-fixed/pull/383) |
