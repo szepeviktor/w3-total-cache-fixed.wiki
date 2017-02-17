@@ -30,4 +30,4 @@ Type | More Information |
 :cyclone: New Feature | [Filter to Set Cache Lifetime Period On A Per-Page Basis](https://github.com/szepeviktor/w3-total-cache-fixed/pull/388) |
 :beetle: Bug Fix | [Warning: _Invalid Arguments in Minify_Environment.php_](https://github.com/szepeviktor/w3-total-cache-fixed/pull/389) |
 :beetle: Bug Fix | [Feeds Not Caching Nor Serving Back as XML](https://github.com/szepeviktor/w3-total-cache-fixed/pull/393) |
-:diamond_shape_with_a_dot_inside: Update | [Smart Browser Cache Defaults](https://github.com/szepeviktor/w3-total-cache-fixed/pull/394) |
+:diamond_shape_with_a_dot_inside: Update | [Smart Browser Cache Default Settings](https://github.com/szepeviktor/w3-total-cache-fixed/pull/394) |
