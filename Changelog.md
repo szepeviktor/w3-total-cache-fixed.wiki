@@ -34,3 +34,4 @@ Type | More Information |
 :diamond_shape_with_a_dot_inside: Update | [Expanded Regex Support & Improved Page Cache Cookies](https://github.com/szepeviktor/w3-total-cache-fixed/pull/398) |
 :beetle: Bug Fix | [Debug Mode Not Working](https://github.com/szepeviktor/w3-total-cache-fixed/pull/405)<br>:wrench: [+ **Extra: #PR406** &ndash; Missed File - Debug Mode Not Working](https://github.com/szepeviktor/w3-total-cache-fixed/pull/406) |
 :beetle: Bug Fix | [PHP Deprecation Notice](https://github.com/szepeviktor/w3-total-cache-fixed/pull/407) |
+:beetle: Bug Fix | [_W3TC-Include-JS-Head_ Tag Implementation Missing For Auto Mode](https://github.com/szepeviktor/w3-total-cache-fixed/pull/401) |
