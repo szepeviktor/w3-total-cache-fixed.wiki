@@ -12,6 +12,10 @@ First remove execution bits from upstream release files.
 1. tests/
 1. bin/
 
+### Composer
+
+1. composer.json
+
 ### GitHub templates
 
 1. ISSUE_TEMPLATE.md
