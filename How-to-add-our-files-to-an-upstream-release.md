@@ -26,3 +26,25 @@ First remove execution bits from upstream release files.
 1. README.md
 1. LICENSE
 1. Add changes in readme.txt, **not** in the old changelog.txt
+
+### File list
+
+```
+bin/install-wp-tests.sh
+composer.json
+.gitattributes
+.gitignore
+ISSUE_TEMPLATE.md
+LICENSE
+phpunit.xml.dist
+PULL_REQUEST_TEMPLATE.md
+README.md
+tests/test-object-cache-memcache.php
+tests/test-object-cache-apcu.php
+tests/w3-object-cache-test.php
+tests/test-object-cache-redis.php
+tests/bootstrap.php
+tests/test-object-cache-apc.php
+tests/test-object-cache-file.php
+.travis.yml
+```
