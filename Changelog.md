@@ -66,3 +66,5 @@ Type | More Information |
 :beetle: Bug Fix | [Return correct data from minify file cache when locking is in use](https://github.com/szepeviktor/w3-total-cache-fixed/pull/522) |
 :beetle: Bug Fix | [Write cache files in binary to prevent corruption of UTF-8 characters](https://github.com/szepeviktor/w3-total-cache-fixed/pull/527) |
 :beetle: Bug Fix | [Fix object caching of arbitrary data within AJAX calls](https://github.com/szepeviktor/w3-total-cache-fixed/pull/537) |
+:beetle: Bug Fix | [Fix for "Fatal error: Uncaught exception 'Exception' with message 'unknown engine'"](https://github.com/szepeviktor/w3-total-cache-fixed/pull/553) |
+:beetle: Bug Fix | [PHP Notice:  Undefined index: minify in CacheFlush_Locally.php](https://github.com/szepeviktor/w3-total-cache-fixed/pull/554) |
