@@ -1,5 +1,3 @@
-# Changelog
-
 All changes by W3 Total Cache (Fixed) contributors (that were or not merged by W3 Total Cache official release):
 
 Type | More Information |
