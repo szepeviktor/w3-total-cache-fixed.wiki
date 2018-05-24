@@ -26,6 +26,7 @@ First remove execution bits from upstream release files.
 1. README.md
 1. LICENSE
 1. Add changes in readme.txt, **not** in the old changelog.txt
+1. Our w3-total-cache.php with the new version
 
 ### File list
 
